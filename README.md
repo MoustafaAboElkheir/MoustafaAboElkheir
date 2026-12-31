@@ -1,6 +1,6 @@
 # Moustafa AbouElkheir
 
-AI and machine learning engineer in Colchester, UK. I build computer vision systems whose decisions can be checked by the people who rely on them.
+AI and machine learning engineer specialising in computer vision, explainable AI and agentic systems.
 
 MSc Artificial Intelligence (Distinction), University of Essex.
 
@@ -10,7 +10,9 @@ MSc Artificial Intelligence (Distinction), University of Essex.
 
 *AI Researcher, January to September 2026. Full-time MSc industry project, supervised by Professor Hani Hagras.*
 
-I led an applied research project in explainable computer vision, from problem definition to an evaluated proof of concept. The work is covered by a confidentiality agreement, so the code, methods and results are not public.
+**Optimisation of Still-Frame Extraction from 360° Video for Efficient Scene Reconstruction and Object Detection**
+
+I led this applied research project in explainable computer vision from problem definition and architecture to an evaluated proof of concept in Python.
 
 ## Two more projects
 
